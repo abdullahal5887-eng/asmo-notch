@@ -8,7 +8,7 @@ A smart notch, a glass dock, clock skins, widgets and live wallpapers for Window
 
 - Needs Windows 11 (64-bit). No administrator password needed.
 - Test version. It isn't signed yet, so Windows may warn you the first time.
-- It updates itself and asks you first. You can turn that off in Settings > Home.
+- It updates itself and asks you first. You can turn that off in Settings > Updates.
 - To remove it: Windows Settings > Apps > Installed apps.
 
 (c) ASMO. All rights reserved.
